@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-15T16:17:38.182755+00:00",
+ "generated_at_utc": "2026-12-16T09:59:42.941247+00:00",
  "date_kst": "2026-12-16",
  "source": "GitHub REST API (search/repositories, readme)",
  "growth_method": "stars now minus stars in baseline snapshot",
@@ -15,15 +15,15 @@
   "claude skill in:name,description",
   "SKILL.md claude in:readme"
  ],
- "candidate_count": 240,
+ "candidate_count": 241,
  "top_total": [
   {
    "full_name": "morluto/rea",
    "url": "https://github.com/morluto/rea",
-   "stars": 500253,
-   "stars_gained": 5024,
-   "age_days": 245,
-   "stars_per_day_since_creation": 2041.8,
+   "stars": 501120,
+   "stars_gained": 5891,
+   "age_days": 246,
+   "stars_per_day_since_creation": 2037.1,
    "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
    "topics": [
     "agent-skills",
@@ -52,10 +52,10 @@
   {
    "full_name": "affaan-m/ECC",
    "url": "https://github.com/affaan-m/ECC",
-   "stars": 323279,
-   "stars_gained": 2747,
-   "age_days": 331,
-   "stars_per_day_since_creation": 976.7,
+   "stars": 323695,
+   "stars_gained": 3163,
+   "age_days": 332,
+   "stars_per_day_since_creation": 975.0,
    "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
    "topics": [
     "ai-agents",
@@ -72,10 +72,10 @@
   {
    "full_name": "multica-ai/andrej-karpathy-skills",
    "url": "https://github.com/multica-ai/andrej-karpathy-skills",
-   "stars": 241382,
-   "stars_gained": 1576,
-   "age_days": 322,
-   "stars_per_day_since_creation": 749.6,
+   "stars": 241477,
+   "stars_gained": 1671,
+   "age_days": 323,
+   "stars_per_day_since_creation": 747.6,
    "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
    "topics": [],
    "readme_excerpt": "# Karpathy-Inspired Claude Code Guidelines > Check out my new project [Multica](https://github.com/multica-ai/multica) — an open-source platform for running and managing coding agents with reusable skills. > > Follow me on X: [https://x.com/jiayuan_jy](https://x.com/jiayuan_jy) A single `CLAUDE.md` file to improve Claude Code behavior, derived from [Andrej Karpathy's observations](https://x.com/karpathy/status/2015883857489522876) on LLM coding pitfalls. English | [简体中文](./README.zh.md) ## The P"
@@ -83,10 +83,10 @@
   {
    "full_name": "DietrichGebert/ponytail",
    "url": "https://github.com/DietrichGebert/ponytail",
-   "stars": 213696,
-   "stars_gained": 5513,
-   "age_days": 186,
-   "stars_per_day_since_creation": 1148.9,
+   "stars": 214281,
+   "stars_gained": 6098,
+   "age_days": 187,
+   "stars_per_day_since_creation": 1145.9,
    "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
    "topics": [
     "agent-skills",
@@ -105,10 +105,10 @@
   {
    "full_name": "anthropics/skills",
    "url": "https://github.com/anthropics/skills",
-   "stars": 208326,
-   "stars_gained": 1770,
+   "stars": 208567,
+   "stars_gained": 2011,
    "age_days": 449,
-   "stars_per_day_since_creation": 464.0,
+   "stars_per_day_since_creation": 464.5,
    "description": "Public repository for Agent Skills",
    "topics": [
     "agent-skills"
@@ -118,10 +118,10 @@
   {
    "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-   "stars": 164040,
-   "stars_gained": 2077,
+   "stars": 164318,
+   "stars_gained": 2355,
    "age_days": 380,
-   "stars_per_day_since_creation": 431.7,
+   "stars_per_day_since_creation": 432.4,
    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
    "topics": [
     "ai-skills",
@@ -149,10 +149,10 @@
   {
    "full_name": "Graphify-Labs/graphify",
    "url": "https://github.com/Graphify-Labs/graphify",
-   "stars": 161259,
-   "stars_gained": 1960,
+   "stars": 161539,
+   "stars_gained": 2240,
    "age_days": 256,
-   "stars_per_day_since_creation": 629.9,
+   "stars_per_day_since_creation": 631.0,
    "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
    "topics": [
     "ai-agents",
@@ -181,10 +181,10 @@
   {
    "full_name": "garrytan/gstack",
    "url": "https://github.com/garrytan/gstack",
-   "stars": 144141,
-   "stars_gained": 904,
-   "age_days": 278,
-   "stars_per_day_since_creation": 518.5,
+   "stars": 144280,
+   "stars_gained": 1043,
+   "age_days": 279,
+   "stars_per_day_since_creation": 517.1,
    "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
    "topics": [
     "agent-skills",
@@ -198,10 +198,10 @@
   {
    "full_name": "Leonxlnx/taste-skill",
    "url": "https://github.com/Leonxlnx/taste-skill",
-   "stars": 129555,
-   "stars_gained": 1765,
-   "age_days": 298,
-   "stars_per_day_since_creation": 434.7,
+   "stars": 129800,
+   "stars_gained": 2010,
+   "age_days": 299,
+   "stars_per_day_since_creation": 434.1,
    "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
    "topics": [
     "agent-skills",
@@ -221,10 +221,10 @@
   {
    "full_name": "addyosmani/agent-skills",
    "url": "https://github.com/addyosmani/agent-skills",
-   "stars": 124887,
-   "stars_gained": 1005,
-   "age_days": 302,
-   "stars_per_day_since_creation": 413.5,
+   "stars": 125154,
+   "stars_gained": 1272,
+   "age_days": 303,
+   "stars_per_day_since_creation": 413.0,
    "description": "Production-grade engineering skills for AI coding agents.",
    "topics": [
     "agent-skills",
@@ -239,10 +239,10 @@
   {
    "full_name": "thedotmack/claude-mem",
    "url": "https://github.com/thedotmack/claude-mem",
-   "stars": 122998,
-   "stars_gained": 554,
-   "age_days": 470,
-   "stars_per_day_since_creation": 261.7,
+   "stars": 123068,
+   "stars_gained": 624,
+   "age_days": 471,
+   "stars_per_day_since_creation": 261.3,
    "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
    "topics": [
     "ai",
@@ -271,10 +271,10 @@
   {
    "full_name": "paperclipai/paperclip",
    "url": "https://github.com/paperclipai/paperclip",
-   "stars": 122101,
-   "stars_gained": 1275,
+   "stars": 122278,
+   "stars_gained": 1452,
    "age_days": 288,
-   "stars_per_day_since_creation": 424.0,
+   "stars_per_day_since_creation": 424.6,
    "description": "The open-source app everyone uses to manage agents at work",
    "topics": [
     "acpx",
@@ -303,10 +303,10 @@
   {
    "full_name": "nexu-io/open-design",
    "url": "https://github.com/nexu-io/open-design",
-   "stars": 112324,
-   "stars_gained": 549,
-   "age_days": 231,
-   "stars_per_day_since_creation": 486.3,
+   "stars": 112408,
+   "stars_gained": 633,
+   "age_days": 232,
+   "stars_per_day_since_creation": 484.5,
    "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
    "topics": [
     "agent-skills",
@@ -335,9 +335,9 @@
   {
    "full_name": "tt-a1i/archify",
    "url": "https://github.com/tt-a1i/archify",
-   "stars": 110763,
-   "stars_gained": 3572,
-   "age_days": 244,
+   "stars": 111217,
+   "stars_gained": 4026,
+   "age_days": 245,
    "stars_per_day_since_creation": 453.9,
    "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
    "topics": [
@@ -367,10 +367,10 @@
   {
    "full_name": "heygen-com/hyperframes",
    "url": "https://github.com/heygen-com/hyperframes",
-   "stars": 106163,
-   "stars_gained": 7998,
-   "age_days": 280,
-   "stars_per_day_since_creation": 379.2,
+   "stars": 107655,
+   "stars_gained": 9490,
+   "age_days": 281,
+   "stars_per_day_since_creation": 383.1,
    "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
    "topics": [
     "agent-skills",
@@ -401,10 +401,10 @@
   {
    "full_name": "heygen-com/hyperframes",
    "url": "https://github.com/heygen-com/hyperframes",
-   "stars": 106163,
-   "stars_gained": 7998,
-   "age_days": 280,
-   "stars_per_day_since_creation": 379.2,
+   "stars": 107655,
+   "stars_gained": 9490,
+   "age_days": 281,
+   "stars_per_day_since_creation": 383.1,
    "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
    "topics": [
     "agent-skills",
@@ -433,10 +433,10 @@
   {
    "full_name": "DietrichGebert/ponytail",
    "url": "https://github.com/DietrichGebert/ponytail",
-   "stars": 213696,
-   "stars_gained": 5513,
-   "age_days": 186,
-   "stars_per_day_since_creation": 1148.9,
+   "stars": 214281,
+   "stars_gained": 6098,
+   "age_days": 187,
+   "stars_per_day_since_creation": 1145.9,
    "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
    "topics": [
     "agent-skills",
@@ -455,10 +455,10 @@
   {
    "full_name": "morluto/rea",
    "url": "https://github.com/morluto/rea",
-   "stars": 500253,
-   "stars_gained": 5024,
-   "age_days": 245,
-   "stars_per_day_since_creation": 2041.8,
+   "stars": 501120,
+   "stars_gained": 5891,
+   "age_days": 246,
+   "stars_per_day_since_creation": 2037.1,
    "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
    "topics": [
     "agent-skills",
@@ -487,10 +487,10 @@
   {
    "full_name": "cloudflare/security-audit-skill",
    "url": "https://github.com/cloudflare/security-audit-skill",
-   "stars": 87899,
-   "stars_gained": 3980,
+   "stars": 88128,
+   "stars_gained": 4209,
    "age_days": 180,
-   "stars_per_day_since_creation": 488.3,
+   "stars_per_day_since_creation": 489.6,
    "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
    "topics": [],
    "readme_excerpt": "# security-audit A coding-agent skill that turns your agent into a security auditor. It audits a whole codebase, reviews each change in CI against the result of that audit, and can go deeper with a six-phase workflow of isolated agents that reproduces findings in a sandbox. This is the skill that seeded Cloudflare's vulnerability discovery harness, described in [Build your own vulnerability harness](https://blog.cloudflare.com/build-your-own-vulnerability-harness). The harness grew into a multi-"
@@ -498,9 +498,9 @@
   {
    "full_name": "tt-a1i/archify",
    "url": "https://github.com/tt-a1i/archify",
-   "stars": 110763,
-   "stars_gained": 3572,
-   "age_days": 244,
+   "stars": 111217,
+   "stars_gained": 4026,
+   "age_days": 245,
    "stars_per_day_since_creation": 453.9,
    "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
    "topics": [
@@ -530,10 +530,10 @@
   {
    "full_name": "affaan-m/ECC",
    "url": "https://github.com/affaan-m/ECC",
-   "stars": 323279,
-   "stars_gained": 2747,
-   "age_days": 331,
-   "stars_per_day_since_creation": 976.7,
+   "stars": 323695,
+   "stars_gained": 3163,
+   "age_days": 332,
+   "stars_per_day_since_creation": 975.0,
    "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
    "topics": [
     "ai-agents",
@@ -550,10 +550,10 @@
   {
    "full_name": "lemomo-ai/lemo-opuscar",
    "url": "https://github.com/lemomo-ai/lemo-opuscar",
-   "stars": 29963,
-   "stars_gained": 2301,
+   "stars": 30163,
+   "stars_gained": 2501,
    "age_days": 80,
-   "stars_per_day_since_creation": 374.5,
+   "stars_per_day_since_creation": 377.0,
    "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
    "topics": [
     "agent-skills",
@@ -582,10 +582,10 @@
   {
    "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-   "stars": 164040,
-   "stars_gained": 2077,
+   "stars": 164318,
+   "stars_gained": 2355,
    "age_days": 380,
-   "stars_per_day_since_creation": 431.7,
+   "stars_per_day_since_creation": 432.4,
    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
    "topics": [
     "ai-skills",
@@ -613,9 +613,9 @@
   {
    "full_name": "blader/humanizer",
    "url": "https://github.com/blader/humanizer",
-   "stars": 81037,
-   "stars_gained": 2014,
-   "age_days": 331,
+   "stars": 81265,
+   "stars_gained": 2242,
+   "age_days": 332,
    "stars_per_day_since_creation": 244.8,
    "description": "Agent skill that removes signs of AI-generated writing from text",
    "topics": [
@@ -636,23 +636,12 @@
    "readme_excerpt": "# Humanizer **Make AI writing sound like you.** An editing skill for English prose. [![Sponsored by cfo.ai. Meet Ari, your AI finance team. Try it free.](assets/cfo-ai.svg)](https://cfo.ai/?utm_source=github&utm_medium=sponsorship&utm_campaign=humanizer) [![GitHub stars](https://img.shields.io/github/stars/blader/humanizer?style=flat)](https://github.com/blader/humanizer/stargazers) [![skills.sh installs](https://skills.sh/b/blader/humanizer)](https://skills.sh/blader/humanizer) ![Before: 🚀 We’r"
   },
   {
-   "full_name": "heydamir/unslop",
-   "url": "https://github.com/heydamir/unslop",
-   "stars": 30449,
-   "stars_gained": 1979,
-   "age_days": 47,
-   "stars_per_day_since_creation": 647.9,
-   "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
-   "topics": [],
-   "readme_excerpt": "# unslop Created by Damir Sokolovsky ([@heydamir](https://x.com/heydamir)), who started the [Unslopping series](https://x.com/heydamir/status/2115063463063998736) on X. More of his work lives at [heydamir.design](https://heydamir.design). ![A vibecoded dashboard unslopping itself, frame by frame](skills/unslop/references/refs/story-dashboard-frames.webp) unslop is a skill for Claude Code, Codex and Google Antigravity that turns vibecoded, AI-looking UI into a designed interface with its own char"
-  },
-  {
    "full_name": "Graphify-Labs/graphify",
    "url": "https://github.com/Graphify-Labs/graphify",
-   "stars": 161259,
-   "stars_gained": 1960,
+   "stars": 161539,
+   "stars_gained": 2240,
    "age_days": 256,
-   "stars_per_day_since_creation": 629.9,
+   "stars_per_day_since_creation": 631.0,
    "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
    "topics": [
     "ai-agents",
@@ -679,12 +668,23 @@
    "readme_excerpt": "<p align=\"center\"> <a href=\"https://graphify.com\"><img src=\"https://raw.githubusercontent.com/Graphify-Labs/graphify/v8/docs/graphify-logo.png\" width=\"360\" height=\"189\" alt=\"Graphify\"/></a> </p> <p align=\"center\"><b>Website:</b> <a href=\"https://graphify.com\">graphify.com</a> &nbsp;&middot;&nbsp; <b>Docs:</b> <a href=\"https://docs.graphify.com\">docs.graphify.com</a></p> <p align=\"center\"> <a href=\"https://trendshift.io/repositories/25296?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_c"
   },
   {
+   "full_name": "heydamir/unslop",
+   "url": "https://github.com/heydamir/unslop",
+   "stars": 30637,
+   "stars_gained": 2167,
+   "age_days": 47,
+   "stars_per_day_since_creation": 651.9,
+   "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
+   "topics": [],
+   "readme_excerpt": "# unslop Created by Damir Sokolovsky ([@heydamir](https://x.com/heydamir)), who started the [Unslopping series](https://x.com/heydamir/status/2115063463063998736) on X. More of his work lives at [heydamir.design](https://heydamir.design). ![A vibecoded dashboard unslopping itself, frame by frame](skills/unslop/references/refs/story-dashboard-frames.webp) unslop is a skill for Claude Code, Codex and Google Antigravity that turns vibecoded, AI-looking UI into a designed interface with its own char"
+  },
+  {
    "full_name": "anthropics/skills",
    "url": "https://github.com/anthropics/skills",
-   "stars": 208326,
-   "stars_gained": 1770,
+   "stars": 208567,
+   "stars_gained": 2011,
    "age_days": 449,
-   "stars_per_day_since_creation": 464.0,
+   "stars_per_day_since_creation": 464.5,
    "description": "Public repository for Agent Skills",
    "topics": [
     "agent-skills"
@@ -694,10 +694,10 @@
   {
    "full_name": "Leonxlnx/taste-skill",
    "url": "https://github.com/Leonxlnx/taste-skill",
-   "stars": 129555,
-   "stars_gained": 1765,
-   "age_days": 298,
-   "stars_per_day_since_creation": 434.7,
+   "stars": 129800,
+   "stars_gained": 2010,
+   "age_days": 299,
+   "stars_per_day_since_creation": 434.1,
    "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
    "topics": [
     "agent-skills",
@@ -717,9 +717,9 @@
   {
    "full_name": "mvanhorn/last30days-skill",
    "url": "https://github.com/mvanhorn/last30days-skill",
-   "stars": 84676,
-   "stars_gained": 1652,
-   "age_days": 325,
+   "stars": 84908,
+   "stars_gained": 1884,
+   "age_days": 326,
    "stars_per_day_since_creation": 260.5,
    "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
    "topics": [
@@ -749,10 +749,10 @@
   {
    "full_name": "multica-ai/andrej-karpathy-skills",
    "url": "https://github.com/multica-ai/andrej-karpathy-skills",
-   "stars": 241382,
-   "stars_gained": 1576,
-   "age_days": 322,
-   "stars_per_day_since_creation": 749.6,
+   "stars": 241477,
+   "stars_gained": 1671,
+   "age_days": 323,
+   "stars_per_day_since_creation": 747.6,
    "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
    "topics": [],
    "readme_excerpt": "# Karpathy-Inspired Claude Code Guidelines > Check out my new project [Multica](https://github.com/multica-ai/multica) — an open-source platform for running and managing coding agents with reusable skills. > > Follow me on X: [https://x.com/jiayuan_jy](https://x.com/jiayuan_jy) A single `CLAUDE.md` file to improve Claude Code behavior, derived from [Andrej Karpathy's observations](https://x.com/karpathy/status/2015883857489522876) on LLM coding pitfalls. English | [简体中文](./README.zh.md) ## The P"
